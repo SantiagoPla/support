@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Flight Log – Privacy</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f5f6f8;
+      --fg: #14181f;
+      --muted: #4b5563;
+      --border: #d8dee6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1216;
+        --surface: #171c22;
+        --fg: #f1f5f9;
+        --muted: #a3b0c0;
+        --border: #2a3340;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 34rem;
+      margin: 0 auto;
+      padding: 1rem 1.25rem 3rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 1.65rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.3rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 1rem;
+      color: var(--fg);
+    }
+    .note {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin: 1.5rem 0;
+    }
+    @media (min-width: 28rem) {
+      .actions {
+        flex-direction: row;
+      }
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 0;
+      min-height: 3.1rem;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.65rem;
+      gap: 0.65rem;
+      border: 1.5px solid #c3ccd8;
+      background: #ffffff;
+      color: #111827;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+    }
+    .btn:hover,
+    .btn:focus-visible {
+      background: #eef1f5;
+      border-color: #8b98a9;
+    }
+    #es,
+    #es:target ~ #en {
+      display: none;
+    }
+    #es:target {
+      display: block;
+    }
+    .langs {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 0.25rem;
+      margin-bottom: 1.25rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .langs a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.6rem 0.5rem;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .langs a[aria-current] {
+      color: var(--fg);
+      font-weight: 700;
+    }
+    .flag {
+      width: 1.45rem;
+      height: 1rem;
+      border-radius: 2px;
+      box-shadow: 0 0 0 1px var(--border);
+    }
+    h2 {
+      margin-top: 1.75rem;
+    }
+    .apps {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .apps li {
+      padding: 0.8rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 0.65rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .apps li + li {
+      margin-top: 0.65rem;
+    }
+    .apps strong,
+    .apps a {
+      color: var(--fg);
+      font-size: 1.05rem;
+    }
+    .thanks {
+      font-weight: 600;
+    }
+    .logo {
+      height: 1.6rem;
+      width: auto;
+      flex: none;
+    }
+    .btn:focus-visible {
+      outline: 2px solid var(--fg);
+      outline-offset: 2px;
+    }
+    .apps + p { margin-top: 1.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div id="es" lang="es">
+      <nav class="langs" aria-label="Idioma">
+        <a href="#en" lang="en" aria-label="English"><svg class="flag" viewBox="0 0 26 18" aria-hidden="true"><path fill="#fff" d="M0 0h26v18H0z"/><path stroke="#b22234" stroke-width="1.385" d="M0 .69h26M0 3.46h26M0 6.23h26M0 9h26M0 11.77h26M0 14.54h26M0 17.31h26"/><path fill="#3c3b6e" d="M0 0h11v9.69H0z"/><path stroke="#fff" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="0 2.2" d="M1.2 1.7h9M2.3 3.8h7M1.2 5.9h9M2.3 8h7"/></svg>EN</a>
+        <span aria-hidden="true">|</span>
+        <a href="#es" lang="es" aria-label="Español" aria-current="true"><svg class="flag" viewBox="0 0 26 18" aria-hidden="true"><path fill="#74acdf" d="M0 0h26v18H0z"/><path fill="#fff" d="M0 6h26v6H0z"/><circle cx="13" cy="9" r="1.9" fill="#f6b40e" stroke="#85340a" stroke-width=".3"/></svg>ES</a>
+      </nav>
+      <h1>Privacidad</h1>
+      <p class="note">Registro de vuelo, app para relojes Garmin · Actualizado el 18 de diciembre de 2026</p>
+      <p>Registro de vuelo no tiene cuentas, publicidad ni estadísticas de uso, y no le manda nada a su desarrollador.</p>
+      <ul class="apps">
+        <li><strong>Ubicación</strong><br>El reloj usa el GPS para detectar los eventos del vuelo, encontrar aeródromos cercanos y calcular la puesta del sol y la declinación magnética. Tus coordenadas no se mandan al servicio meteorológico.</li>
+        <li><strong>En el reloj</strong><br>Los vuelos, los totales, los datos de los aviones, los ajustes y la última posición se guardan en el reloj. Al borrar la app se borran.</li>
+        <li><strong>Meteorología</strong><br>Para bajar el METAR, el TAF y las coordenadas de los aeródromos, la app manda códigos de aeródromos por tu teléfono a aviationweather.gov (NOAA). Son tus favoritos y el más cercano a vos, que puede indicar tu zona aproximada. Como cualquier sitio, ese servicio también recibe tu dirección de internet.</li>
+        <li><strong>Garmin Connect</strong><br>Si "Guardar en Connect" está encendido (viene así), cada vuelo se guarda como actividad con su recorrido GPS y va a tu cuenta de Garmin, según la política de privacidad de Garmin. Se apaga en los ajustes de la app.</li>
+      </ul>
+      <p>Consultas: usá "Contactar al desarrollador" en la página de la app en la tienda.</p>
+    </div>
+    <div id="en" lang="en">
+      <nav class="langs" aria-label="Language">
+        <a href="#en" lang="en" aria-label="English" aria-current="true"><svg class="flag" viewBox="0 0 26 18" aria-hidden="true"><path fill="#fff" d="M0 0h26v18H0z"/><path stroke="#b22234" stroke-width="1.385" d="M0 .69h26M0 3.46h26M0 6.23h26M0 9h26M0 11.77h26M0 14.54h26M0 17.31h26"/><path fill="#3c3b6e" d="M0 0h11v9.69H0z"/><path stroke="#fff" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="0 2.2" d="M1.2 1.7h9M2.3 3.8h7M1.2 5.9h9M2.3 8h7"/></svg>EN</a>
+        <span aria-hidden="true">|</span>
+        <a href="#es" lang="es" aria-label="Español"><svg class="flag" viewBox="0 0 26 18" aria-hidden="true"><path fill="#74acdf" d="M0 0h26v18H0z"/><path fill="#fff" d="M0 6h26v6H0z"/><circle cx="13" cy="9" r="1.9" fill="#f6b40e" stroke="#85340a" stroke-width=".3"/></svg>ES</a>
+      </nav>
+      <h1>Privacy</h1>
+      <p class="note">Flight Log, an app for Garmin watches · Updated December 18, 2026</p>
+      <p>Flight Log has no accounts, ads or analytics, and sends nothing to its developer.</p>
+      <ul class="apps">
+        <li><strong>Location</strong><br>The watch uses GPS to detect flight events, find nearby airports, and calculate sunset and magnetic variation. Your coordinates are not sent to the weather service.</li>
+        <li><strong>On the watch</strong><br>Flights, totals, aircraft data, settings and the last position are stored on the watch. Deleting the app deletes them.</li>
+        <li><strong>Weather</strong><br>To download METAR, TAF and airport coordinates, the app sends airport codes through your phone to aviationweather.gov (NOAA). They are your favorites and the airport nearest to you, which can reveal your approximate area. Like any website, that service also receives your internet address.</li>
+        <li><strong>Garmin Connect</strong><br>If "Save to Connect" is on (the default), each flight is saved as an activity with its GPS track and goes to your Garmin account, under Garmin's privacy policy. You can turn this off in the app's settings.</li>
+      </ul>
+      <p>Questions: use "Contact Developer" on the app's store page.</p>
+    </div>
+  </main>
+</body>
+</html>
