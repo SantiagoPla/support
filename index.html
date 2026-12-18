@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
-  <title>Apoyar la app · Registro de vuelo</title>
+  <title>Support the app · Flight Log</title>
   <style>
     :root {
       --bg: #ffffff;
@@ -13,12 +13,6 @@
       --fg: #14181f;
       --muted: #4b5563;
       --border: #d8dee6;
-      --btn-bg: #111827;
-      --btn-fg: #ffffff;
-      --btn-hover: #273244;
-      --btn-sec-bg: #ffffff;
-      --btn-sec-fg: #111827;
-      --btn-sec-hover: #eef1f5;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -27,12 +21,6 @@
         --fg: #f1f5f9;
         --muted: #a3b0c0;
         --border: #2a3340;
-        --btn-bg: #f1f5f9;
-        --btn-fg: #0f1216;
-        --btn-hover: #dbe3ec;
-        --btn-sec-bg: #171c22;
-        --btn-sec-fg: #f1f5f9;
-        --btn-sec-hover: #222a34;
       }
     }
     * {
@@ -92,9 +80,10 @@
       min-height: 3.1rem;
       padding: 0.75rem 1.25rem;
       border-radius: 0.65rem;
-      border: 1.5px solid var(--btn-bg);
-      background: var(--btn-bg);
-      color: var(--btn-fg);
+      gap: 0.65rem;
+      border: 1.5px solid #c3ccd8;
+      background: #ffffff;
+      color: #111827;
       font-size: 1.05rem;
       font-weight: 600;
       text-decoration: none;
@@ -102,18 +91,13 @@
     }
     .btn:hover,
     .btn:focus-visible {
-      background: var(--btn-hover);
-      border-color: var(--btn-hover);
+      background: #eef1f5;
+      border-color: #8b98a9;
     }
-    .btn-alt {
-      background: var(--btn-sec-bg);
-      color: var(--btn-sec-fg);
-      border-color: var(--border);
-    }
-    .btn-alt:hover,
-    .btn-alt:focus-visible {
-      background: var(--btn-sec-hover);
-      border-color: var(--muted);
+    .logo {
+      height: 1.6rem;
+      width: auto;
+      flex: none;
     }
     .btn:focus-visible {
       outline: 2px solid var(--fg);
@@ -128,34 +112,35 @@
 </head>
 <body>
   <main>
-    <section lang="es">
-      <h1>Apoyar la app</h1>
-      <p>
-        <strong>Registro de vuelo</strong> es gratis y completa: todas las funciones están incluidas
-        y donar no desbloquea nada.
-      </p>
-      <p class="note">
-        Si la usás, te resulta útil y querés dar una mano para seguir manteniéndola, podés hacer un
-        aporte voluntario por cualquiera de estos dos medios.
-      </p>
-    </section>
-
-    <div class="actions">
-      <a class="btn" href="https://www.paypal.me/santiagopla3" target="_blank" rel="noopener noreferrer">PayPal</a>
-      <a class="btn btn-alt" href="https://cafecito.app/santiago-pla-dev" target="_blank" rel="noopener noreferrer">Cafecito</a>
-    </div>
-
-    <hr>
-
     <section lang="en">
-      <h2>Support the app</h2>
+      <h1>Support the app</h1>
       <p>
         <strong>Flight Log</strong> is free and complete: every feature is included and donating
         unlocks nothing.
       </p>
       <p class="note">
         If you find it useful and would like to help support ongoing maintenance, you can leave a
-        voluntary contribution using either link above.
+        voluntary contribution using either link below.
+      </p>
+    </section>
+
+    <div class="actions">
+      <!-- Logos: official files from paypalobjects.com and cdn.cafecito.app, unmodified shapes and colors -->
+      <a class="btn" href="https://www.paypal.me/santiagopla3" target="_blank" rel="noopener noreferrer"><svg class="logo" aria-hidden="true" focusable="false" fill="none" viewBox="0 0 48 48"><g clip-path="url(#pp)"><path fill="#002991" d="M38.914 13.35c0 5.574-5.144 12.15-12.927 12.15H18.49l-.368 2.322L16.373 39H7.056l5.605-36h15.095c5.083 0 9.082 2.833 10.555 6.77a9.687 9.687 0 0 1 .603 3.58z"/><path fill="#60CDFF" d="M44.284 23.7A12.894 12.894 0 0 1 31.53 34.5h-5.206L24.157 48H14.89l1.483-9 1.75-11.178.367-2.322h7.497c7.773 0 12.927-6.576 12.927-12.15 3.825 1.974 6.055 5.963 5.37 10.35z"/><path fill="#008CFF" d="M38.914 13.35C37.31 12.511 35.365 12 33.248 12h-12.64L18.49 25.5h7.497c7.773 0 12.927-6.576 12.927-12.15z"/></g><defs><clipPath id="pp"><path fill="#fff" d="M7.056 3h37.35v45H7.056z"/></clipPath></defs></svg><span>PayPal</span></a>
+      <a class="btn" href="https://cafecito.app/santiago-pla-dev" target="_blank" rel="noopener noreferrer"><svg class="logo" aria-hidden="true" focusable="false" viewBox="0 0 27 24" fill="none"><path d="M20.9519 0H8.22004C5.12174 0 2.58598 2.53576 2.58598 5.63406V8.05214C1.06338 8.71945 0 10.2377 0 12.0057C0 13.7737 1.06338 15.292 2.58598 15.9593V18.3659C2.58598 21.4642 5.12174 24 8.22004 24H20.9519C24.0502 24 26.586 21.4642 26.586 18.3659V5.63406C26.586 2.53576 24.0502 0 20.9519 0Z" fill="#8FA2CC"/><path d="M20.0188 15.7828C20.765 14.7166 21.2042 13.4193 21.2042 12.0201C21.2042 8.38936 18.2609 5.44604 14.6301 5.44604C10.9994 5.44604 8.05469 8.38936 8.05469 12.0201C8.05469 15.6508 10.998 18.5941 14.6287 18.5941C15.9848 18.5941 17.2434 18.1837 18.2896 17.4805L21.0851 18.5697L20.0188 15.7828Z" fill="#C6DDF4"/><path d="M14.6302 2.78979C10.7569 2.78979 7.44336 5.17631 6.07431 8.55731H4.64211C2.74783 8.55731 1.20801 10.0986 1.20801 11.9914C1.20801 13.8843 2.74927 15.4255 4.64211 15.4255H6.05135C7.40605 18.8381 10.7354 21.2519 14.6316 21.2519C16.6163 21.2519 18.4517 20.6233 19.9571 19.5585L18.4173 18.9587C17.2936 19.5729 16.0035 19.923 14.6316 19.923C10.2676 19.923 6.7287 16.3856 6.7287 12.0201C6.7287 7.65466 10.2661 4.11723 14.6316 4.11723C18.9956 4.11723 22.5345 7.65466 22.5345 12.0201C22.5345 13.448 22.1542 14.7855 21.4926 15.9407L22.0796 17.4719C23.2004 15.9436 23.8633 14.0593 23.8633 12.0201C23.8605 6.92278 19.7275 2.78979 14.6302 2.78979ZM4.64068 14.0579L4.57323 14.0593C3.46393 14.0235 2.57132 13.1093 2.57132 11.9914C2.57132 10.8807 3.45245 9.97085 4.55314 9.92493H5.64092C5.4845 10.5994 5.39839 11.2997 5.39839 12.0216C5.39839 12.7219 5.47876 13.4035 5.62657 14.0593H4.64068V14.0579Z" fill="white"/></svg><span>Cafecito</span></a>
+    </div>
+
+    <hr>
+
+    <section lang="es">
+      <h2>Apoyar la app</h2>
+      <p>
+        <strong>Registro de vuelo</strong> es gratis y completa: todas las funciones están incluidas
+        y donar no desbloquea nada.
+      </p>
+      <p class="note">
+        Si la usás, te resulta útil y querés dar una mano para seguir manteniéndola, podés hacer un
+        aporte voluntario con cualquiera de los dos botones de arriba.
       </p>
     </section>
   </main>
