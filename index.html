@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Apoyar la app · Registro de vuelo</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f5f6f8;
+      --fg: #14181f;
+      --muted: #4b5563;
+      --border: #d8dee6;
+      --btn-bg: #111827;
+      --btn-fg: #ffffff;
+      --btn-hover: #273244;
+      --btn-sec-bg: #ffffff;
+      --btn-sec-fg: #111827;
+      --btn-sec-hover: #eef1f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1216;
+        --surface: #171c22;
+        --fg: #f1f5f9;
+        --muted: #a3b0c0;
+        --border: #2a3340;
+        --btn-bg: #f1f5f9;
+        --btn-fg: #0f1216;
+        --btn-hover: #dbe3ec;
+        --btn-sec-bg: #171c22;
+        --btn-sec-fg: #f1f5f9;
+        --btn-sec-hover: #222a34;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 34rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 1.65rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.3rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 1rem;
+      color: var(--fg);
+    }
+    .note {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin: 1.5rem 0 2rem;
+    }
+    @media (min-width: 28rem) {
+      .actions {
+        flex-direction: row;
+      }
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 0;
+      min-height: 3.1rem;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.65rem;
+      border: 1.5px solid var(--btn-bg);
+      background: var(--btn-bg);
+      color: var(--btn-fg);
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+    }
+    .btn:hover,
+    .btn:focus-visible {
+      background: var(--btn-hover);
+      border-color: var(--btn-hover);
+    }
+    .btn-alt {
+      background: var(--btn-sec-bg);
+      color: var(--btn-sec-fg);
+      border-color: var(--border);
+    }
+    .btn-alt:hover,
+    .btn-alt:focus-visible {
+      background: var(--btn-sec-hover);
+      border-color: var(--muted);
+    }
+    .btn:focus-visible {
+      outline: 2px solid var(--fg);
+      outline-offset: 2px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section lang="es">
+      <h1>Apoyar la app</h1>
+      <p>
+        <strong>Registro de vuelo</strong> es gratis y completa: todas las funciones están incluidas
+        y donar no desbloquea nada.
+      </p>
+      <p class="note">
+        Si la usás, te resulta útil y querés dar una mano para seguir manteniéndola, podés hacer un
+        aporte voluntario por cualquiera de estos dos medios.
+      </p>
+    </section>
+
+    <div class="actions">
+      <a class="btn" href="https://www.paypal.me/santiagopla3" target="_blank" rel="noopener noreferrer">PayPal</a>
+      <a class="btn btn-alt" href="https://cafecito.app/santiago-pla-dev" target="_blank" rel="noopener noreferrer">Cafecito</a>
+    </div>
+
+    <hr>
+
+    <section lang="en">
+      <h2>Support the app</h2>
+      <p>
+        <strong>Flight Log</strong> is free and complete: every feature is included and donating
+        unlocks nothing.
+      </p>
+      <p class="note">
+        If you find it useful and would like to help support ongoing maintenance, you can leave a
+        voluntary contribution using either link above.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
