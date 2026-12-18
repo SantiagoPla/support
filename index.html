@@ -94,6 +94,33 @@
       background: #eef1f5;
       border-color: #8b98a9;
     }
+    h3 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.1rem;
+    }
+    section h2 {
+      margin-top: 1.75rem;
+    }
+    .apps {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .apps li {
+      padding: 0.8rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 0.65rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .apps li + li {
+      margin-top: 0.65rem;
+    }
+    .apps strong,
+    .apps a {
+      color: var(--fg);
+      font-size: 1.05rem;
+    }
     .thanks {
       font-weight: 600;
     }
@@ -132,6 +159,13 @@
 
     <p class="thanks" lang="en">Thank you for using what I make, and for any support you give. It means a lot.</p>
 
+    <section lang="en">
+      <h2>My apps</h2>
+      <ul class="apps">
+        <li><strong>Flight Log</strong><br>Free Garmin watch app for pilots: flight times, landings, METAR and more.</li>
+      </ul>
+    </section>
+
     <hr>
 
     <section lang="es">
@@ -143,6 +177,10 @@
         nada.
       </p>
       <p class="thanks">Gracias por usar lo que hago y por cualquier apoyo que me des. Significa mucho.</p>
+      <h3>Mis apps</h3>
+      <ul class="apps">
+        <li><strong>Registro de vuelo</strong><br>App gratis para relojes Garmin, para pilotos: tiempos de vuelo, aterrizajes, METAR y más.</li>
+      </ul>
     </section>
   </main>
 </body>
